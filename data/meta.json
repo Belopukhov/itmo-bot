@@ -1,0 +1,66 @@
+{
+  "ai": {
+    "slug": "ai",
+    "title": "Искусственный интеллект",
+    "url": "https://abit.itmo.ru/program/master/ai",
+    "cost_per_year_rub": 599000,
+    "study_form": "очная",
+    "duration_years": 2.0,
+    "lang": "русский",
+    "dorm": true,
+    "military": true,
+    "accreditation": true,
+    "manager_name": null,
+    "manager_email": null,
+    "manager_phone": null,
+    "directions": [
+      {
+        "code": "09.04.01",
+        "name": "Информатика и вычислительная техника",
+        "budget": 51,
+        "target": 4,
+        "contract": 55
+      },
+      {
+        "code": "11.04.02",
+        "name": "Инфокоммуникационные технологии и системы связи",
+        "budget": 80,
+        "target": 5,
+        "contract": 25
+      },
+      {
+        "code": "27.04.05",
+        "name": "Инноватика",
+        "budget": 80,
+        "target": 5,
+        "contract": 40
+      }
+    ],
+    "plan_local_path": "/home/maxim/Programming/Other/itmo-exam/data/plans/ai_plan.pdf"
+  },
+  "ai_product": {
+    "slug": "ai_product",
+    "title": "Управление ИИ-продуктами/AI Product",
+    "url": "https://abit.itmo.ru/program/master/ai_product",
+    "cost_per_year_rub": 599000,
+    "study_form": "очная",
+    "duration_years": 2.0,
+    "lang": "русский",
+    "dorm": true,
+    "military": true,
+    "accreditation": true,
+    "manager_name": null,
+    "manager_email": null,
+    "manager_phone": null,
+    "directions": [
+      {
+        "code": "02.04.03",
+        "name": "еское обеспечение и администрирование информационных систем",
+        "budget": 14,
+        "target": 0,
+        "contract": 50
+      }
+    ],
+    "plan_local_path": "/home/maxim/Programming/Other/itmo-exam/data/plans/ai_product_plan.pdf"
+  }
+}
